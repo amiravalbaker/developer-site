@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mute Button Privacy Policy</title>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #333; }
+    h1, h2 { color: #2c3e50; }
+    table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Mute Button Privacy Policy</h1>
+  <p><strong>App:</strong> Mute Button (<code>com.mutebutton.overlay</code>)<br>
+  <strong>Effective:</strong> 19 December 2026<br>
+  <strong>Source:</strong> <a href="https://github.com">https://github.com</a></p>
+  <p>This policy outlines how the Android app Mute Button handles data on your device.</p>
+
+  <h2>Summary</h2>
+  <p>Mute Button toggles your microphone and audio locally via a floating overlay bubble or Quick Settings tile.</p>
+  <ul>
+    <li>No advertisements, analytics, crash-reporting, or third-party tracking SDKs.</li>
+    <li>No backend servers and no <code>INTERNET</code> permission requested.</li>
+    <li>Zero personal data is collected, recorded, or shared with the developer.</li>
+    <li>Preferences stay strictly on your device in local storage.</li>
+  </ul>
+
+  <h2>Local Storage</h2>
+  <p>Settings are saved privately on your phone (<code>mute_button_prefs</code> and <code>perm_chain</code>) and never uploaded:</p>
+  <ul>
+    <li><strong>Mute &amp; Mode States:</strong> Restores mute status, bubble toggle, and Quick Settings tile state.</li>
+    <li><strong>Volume &amp; Layout:</strong> Saves prior media/call volumes and overlay bubble screen coordinates.</li>
+    <li><strong>Permission Prompts:</strong> Tracks prior permission requests to guide system settings navigation.</li>
+  </ul>
+
+  <h2>Android Backup</h2>
+  <p>With <code>android:allowBackup="true"</code> enabled, your device's operating system may include local preferences in standard OS backups or device transfers. The developer does not operate backup servers or access this data.</p>
+
+  <h2>App Permissions</h2>
+  <table>
+    <tr><th>Permission</th><th>Purpose</th></tr>
+    <tr><td><code>SYSTEM_ALERT_WINDOW</code></td><td>Displays the draggable mute bubble over other apps.</td></tr>
+    <tr><td><code>MODIFY_AUDIO_SETTINGS</code></td><td>Mutes and unmutes the microphone and audio streams.</td></tr>
+    <tr><td><code>RECORD_AUDIO</code></td><td>Required by Android on some devices to toggle microphone mute; no audio is ever recorded or saved.</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code></td><td>Keeps the overlay bubble active while enabled.</td></tr>
+    <tr><td><code>POST_NOTIFICATIONS</code></td><td>Shows the persistent service status notification on Android 13+.</td></tr>
+    <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restarts the overlay bubble after reboot if it was left turned on.</td></tr>
+  </table>
+  <p>The app also uses <code>BIND_QUICK_SETTINGS_TILE</code> for tile functionality and package <code>&lt;queries&gt;</code> solely to open device permission menus during setup.</p>
+
+  <h2>Audio, Third Parties &amp; Children</h2>
+  <p>Mute Button uses standard Android <code>AudioManager</code> controls rather than recording APIs, does not include accounts or payments, and does not collect data from any users, including children.</p>
+
+  <h2>Your Choices &amp; Contact</h2>
+  <p>You can disable features in the app, revoke permissions in Android Settings, or uninstall the app to clear local data. Policy updates are posted to the repository, and questions can be submitted at <a href="https://github.com">https://github.com</a>.</p>
+</body>
+</html>
